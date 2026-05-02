@@ -19,10 +19,7 @@ enum MuscleFilter {
 
 @immutable
 class FiltersState {
-  const FiltersState({
-    this.muscleGroup = MuscleFilter.all,
-    this.query = '',
-  });
+  const FiltersState({this.muscleGroup = MuscleFilter.all, this.query = ''});
 
   final MuscleFilter muscleGroup;
   final String query;
@@ -48,5 +45,6 @@ class FiltersNotifier extends Notifier<FiltersState> {
   }
 }
 
-final filtersProvider =
-    NotifierProvider<FiltersNotifier, FiltersState>(FiltersNotifier.new);
+final filtersProvider = NotifierProvider<FiltersNotifier, FiltersState>(
+  FiltersNotifier.new,
+);

@@ -11,10 +11,7 @@ class MuscleStyle {
 
 class MusclePalette {
   static const _styles = <String, MuscleStyle>{
-    'peito': MuscleStyle(
-      background: Color(0xFFEDE9FE),
-      ink: Color(0xFF6D5DF6),
-    ),
+    'peito': MuscleStyle(background: Color(0xFFEDE9FE), ink: Color(0xFF6D5DF6)),
     'costas': MuscleStyle(
       background: Color(0xFFE3F4E2),
       ink: Color(0xFF38A169),
@@ -31,18 +28,12 @@ class MusclePalette {
       background: Color(0xFFE6F1FF),
       ink: Color(0xFF2563EB),
     ),
-    'ombro': MuscleStyle(
-      background: Color(0xFFFFF1D6),
-      ink: Color(0xFFD97706),
-    ),
+    'ombro': MuscleStyle(background: Color(0xFFFFF1D6), ink: Color(0xFFD97706)),
     'abdomen': MuscleStyle(
       background: Color(0xFFE3F8E8),
       ink: Color(0xFF22A06B),
     ),
-    'core': MuscleStyle(
-      background: Color(0xFFE3F8E8),
-      ink: Color(0xFF22A06B),
-    ),
+    'core': MuscleStyle(background: Color(0xFFE3F8E8), ink: Color(0xFF22A06B)),
   };
 
   static const _fallback = MuscleStyle(

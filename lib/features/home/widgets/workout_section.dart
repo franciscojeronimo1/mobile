@@ -31,7 +31,7 @@ class WorkoutSection extends StatelessWidget {
         ...workout.exercises.map(
           (exercise) => Padding(
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 10),
-            child: ExerciseCard(exercise: exercise),
+            child: ExerciseCard(workoutName: workout.name, exercise: exercise),
           ),
         ),
       ],

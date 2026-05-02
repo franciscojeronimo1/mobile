@@ -90,10 +90,7 @@ class _EmptyState extends StatelessWidget {
             const Text(
               'Tente outro filtro ou termo de busca.',
               textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: 13,
-                color: AppColors.textSecondary,
-              ),
+              style: TextStyle(fontSize: 13, color: AppColors.textSecondary),
             ),
           ],
         ),

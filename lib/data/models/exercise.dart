@@ -1,5 +1,7 @@
 import 'package:flutter/foundation.dart';
 
+import '../../core/constants/free_exercise_db.dart';
+
 @immutable
 class Exercise {
   const Exercise({
@@ -10,6 +12,8 @@ class Exercise {
     required this.sets,
     required this.reps,
     required this.iconKey,
+    required this.instructions,
+    this.freeExerciseDbFolder,
   });
 
   final String id;
@@ -29,9 +33,25 @@ class Exercise {
   /// Identifica o SVG: `assets/icons/stick/<iconKey>.svg`.
   final String iconKey;
 
+  /// Passos em português para a tela de detalhe.
+  final List<String> instructions;
+
+  /// ID da pasta no free-exercise-db (ex.: `Barbell_Bench_Press_-_Medium_Grip`).
+  /// Usado para montar `.../0.jpg` e `.../1.jpg`.
+  final String? freeExerciseDbFolder;
+
   String get repsLabel => '$sets × $reps';
 
   String get musclesText => musclesLabel.join(' · ');
+
+  bool get hasFreeExerciseDbAnimation =>
+      freeExerciseDbFolder != null && freeExerciseDbFolder!.isNotEmpty;
+
+  List<Uri> get freeExerciseDbImageUris {
+    final folder = freeExerciseDbFolder;
+    if (folder == null || folder.isEmpty) return const [];
+    return FreeExerciseDb.animationPairUris(folder);
+  }
 
   factory Exercise.fromJson(Map<String, dynamic> json) {
     return Exercise(
@@ -44,6 +64,10 @@ class Exercise {
       sets: (json['sets'] as num).toInt(),
       reps: json['reps'].toString(),
       iconKey: json['iconKey'] as String,
+      instructions: (json['instructions'] as List<dynamic>)
+          .map((e) => e as String)
+          .toList(growable: false),
+      freeExerciseDbFolder: json['freeExerciseDbFolder'] as String?,
     );
   }
 }

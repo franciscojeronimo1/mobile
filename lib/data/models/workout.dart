@@ -25,10 +25,6 @@ class Workout {
   }
 
   Workout copyWith({List<Exercise>? exercises}) {
-    return Workout(
-      id: id,
-      name: name,
-      exercises: exercises ?? this.exercises,
-    );
+    return Workout(id: id, name: name, exercises: exercises ?? this.exercises);
   }
 }

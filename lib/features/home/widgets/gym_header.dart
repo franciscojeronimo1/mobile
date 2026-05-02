@@ -17,9 +17,7 @@ class _GymHeaderState extends ConsumerState<GymHeader> {
   @override
   void initState() {
     super.initState();
-    _controller = TextEditingController(
-      text: ref.read(filtersProvider).query,
-    );
+    _controller = TextEditingController(text: ref.read(filtersProvider).query);
   }
 
   @override
@@ -84,11 +82,7 @@ class _SearchField extends StatelessWidget {
       child: Row(
         children: [
           const SizedBox(width: 14),
-          const Icon(
-            Icons.search,
-            size: 20,
-            color: AppColors.headerSearchIcon,
-          ),
+          const Icon(Icons.search, size: 20, color: AppColors.headerSearchIcon),
           const SizedBox(width: 10),
           Expanded(
             child: TextField(

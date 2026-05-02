@@ -25,18 +25,22 @@ final filteredWorkoutsProvider = Provider<AsyncValue<List<Workout>>>((ref) {
 
     final result = <Workout>[];
     for (final workout in workouts) {
-      final filteredExercises = workout.exercises.where((exercise) {
-        final matchesMuscle = muscle == MuscleFilter.all ||
-            exercise.muscleGroup.toLowerCase() == muscle.key;
+      final filteredExercises = workout.exercises
+          .where((exercise) {
+            final matchesMuscle =
+                muscle == MuscleFilter.all ||
+                exercise.muscleGroup.toLowerCase() == muscle.key;
 
-        if (!matchesMuscle) return false;
-        if (query.isEmpty) return true;
+            if (!matchesMuscle) return false;
+            if (query.isEmpty) return true;
 
-        final inName = exercise.name.toLowerCase().contains(query);
-        final inMuscles = exercise.musclesLabel
-            .any((m) => m.toLowerCase().contains(query));
-        return inName || inMuscles;
-      }).toList(growable: false);
+            final inName = exercise.name.toLowerCase().contains(query);
+            final inMuscles = exercise.musclesLabel.any(
+              (m) => m.toLowerCase().contains(query),
+            );
+            return inName || inMuscles;
+          })
+          .toList(growable: false);
 
       if (filteredExercises.isNotEmpty) {
         result.add(workout.copyWith(exercises: filteredExercises));
