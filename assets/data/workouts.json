@@ -1,0 +1,157 @@
+{
+  "workouts": [
+    {
+      "id": "treino_a",
+      "name": "Treino A",
+      "exercises": [
+        {
+          "id": "supino_reto",
+          "name": "Supino Reto",
+          "muscleGroup": "peito",
+          "musclesLabel": ["Peitoral maior", "Tríceps"],
+          "sets": 4,
+          "reps": "10",
+          "iconKey": "chest"
+        },
+        {
+          "id": "supino_inclinado",
+          "name": "Supino Inclinado",
+          "muscleGroup": "peito",
+          "musclesLabel": ["Peitoral superior", "Ombro anterior"],
+          "sets": 3,
+          "reps": "12",
+          "iconKey": "chest"
+        },
+        {
+          "id": "crucifixo",
+          "name": "Crucifixo",
+          "muscleGroup": "peito",
+          "musclesLabel": ["Peitoral maior"],
+          "sets": 3,
+          "reps": "12",
+          "iconKey": "chest"
+        },
+        {
+          "id": "triceps_pulley",
+          "name": "Tríceps Pulley",
+          "muscleGroup": "triceps",
+          "musclesLabel": ["Tríceps braquial"],
+          "sets": 4,
+          "reps": "12",
+          "iconKey": "triceps"
+        },
+        {
+          "id": "triceps_frances",
+          "name": "Tríceps Francês",
+          "muscleGroup": "triceps",
+          "musclesLabel": ["Tríceps braquial"],
+          "sets": 3,
+          "reps": "12",
+          "iconKey": "triceps"
+        }
+      ]
+    },
+    {
+      "id": "treino_b",
+      "name": "Treino B",
+      "exercises": [
+        {
+          "id": "puxada_frontal",
+          "name": "Puxada Frontal",
+          "muscleGroup": "costas",
+          "musclesLabel": ["Dorsal", "Bíceps"],
+          "sets": 4,
+          "reps": "12",
+          "iconKey": "back"
+        },
+        {
+          "id": "remada_curvada",
+          "name": "Remada Curvada",
+          "muscleGroup": "costas",
+          "musclesLabel": ["Dorsal", "Trapézio médio"],
+          "sets": 4,
+          "reps": "10",
+          "iconKey": "back"
+        },
+        {
+          "id": "remada_baixa",
+          "name": "Remada Baixa",
+          "muscleGroup": "costas",
+          "musclesLabel": ["Dorsal", "Romboides"],
+          "sets": 3,
+          "reps": "12",
+          "iconKey": "back"
+        },
+        {
+          "id": "rosca_direta",
+          "name": "Rosca Direta",
+          "muscleGroup": "biceps",
+          "musclesLabel": ["Bíceps braquial"],
+          "sets": 3,
+          "reps": "12",
+          "iconKey": "biceps"
+        },
+        {
+          "id": "rosca_alternada",
+          "name": "Rosca Alternada",
+          "muscleGroup": "biceps",
+          "musclesLabel": ["Bíceps braquial", "Braquial"],
+          "sets": 3,
+          "reps": "12",
+          "iconKey": "biceps"
+        }
+      ]
+    },
+    {
+      "id": "treino_c",
+      "name": "Treino C",
+      "exercises": [
+        {
+          "id": "agachamento",
+          "name": "Agachamento",
+          "muscleGroup": "pernas",
+          "musclesLabel": ["Quadríceps", "Glúteos"],
+          "sets": 5,
+          "reps": "8",
+          "iconKey": "legs"
+        },
+        {
+          "id": "leg_press",
+          "name": "Leg Press",
+          "muscleGroup": "pernas",
+          "musclesLabel": ["Quadríceps", "Glúteos"],
+          "sets": 4,
+          "reps": "12",
+          "iconKey": "legs"
+        },
+        {
+          "id": "cadeira_extensora",
+          "name": "Cadeira Extensora",
+          "muscleGroup": "pernas",
+          "musclesLabel": ["Quadríceps"],
+          "sets": 3,
+          "reps": "15",
+          "iconKey": "legs"
+        },
+        {
+          "id": "stiff",
+          "name": "Stiff",
+          "muscleGroup": "pernas",
+          "musclesLabel": ["Posteriores", "Glúteos"],
+          "sets": 4,
+          "reps": "10",
+          "iconKey": "legs"
+        },
+        {
+          "id": "prancha",
+          "name": "Prancha",
+          "muscleGroup": "abdomen",
+          "musclesLabel": ["Core"],
+          "sets": 3,
+          "reps": "45s",
+          "iconKey": "plank"
+        }
+      ]
+    }
+  ]
+}
