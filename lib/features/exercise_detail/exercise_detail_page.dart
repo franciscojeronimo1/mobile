@@ -123,6 +123,11 @@ class ExerciseDetailPage extends ConsumerWidget {
                 'Como fazer',
                 style: textTheme.titleMedium?.copyWith(fontSize: 17),
               ),
+              const SizedBox(height: 4),
+              Text(
+                'Texto dos passos vem do catálogo (inglês), como no free-exercise-db.',
+                style: textTheme.bodyMedium?.copyWith(fontSize: 11),
+              ),
               const SizedBox(height: 12),
               ...List.generate(exercise.instructions.length, (i) {
                 final step = exercise.instructions[i];
@@ -165,7 +170,7 @@ class ExerciseDetailPage extends ConsumerWidget {
               }),
               const SizedBox(height: 12),
               Text(
-                'Fonte das imagens: yuhonas/free-exercise-db (Unlicense).',
+                'Catálogo de exercícios e imagens: yuhonas/free-exercise-db (Unlicense).',
                 style: textTheme.bodyMedium?.copyWith(fontSize: 11),
               ),
             ],

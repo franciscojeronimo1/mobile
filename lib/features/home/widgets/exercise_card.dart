@@ -31,7 +31,7 @@ class ExerciseCard extends StatelessWidget {
       child: InkWell(
         borderRadius: BorderRadius.circular(16),
         onTap: () => context.push(
-          '/exercise/${exercise.id}',
+          '/exercise/${Uri.encodeComponent(exercise.id)}',
           extra: ExerciseDetailExtra(
             workoutName: workoutName,
             exercise: exercise,

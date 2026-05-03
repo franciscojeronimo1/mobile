@@ -22,7 +22,7 @@ class Exercise {
   /// Chave usada no filtro e na paleta de cores: peito, costas, pernas, biceps, etc.
   final String muscleGroup;
 
-  /// Lista de músculos exibida no subtítulo do card. Ex: ["Peitoral maior", "Tríceps"].
+  /// Rótulos exibidos no subtítulo do card (tipicamente em PT).
   final List<String> musclesLabel;
 
   final int sets;
@@ -33,7 +33,7 @@ class Exercise {
   /// Identifica o SVG: `assets/icons/stick/<iconKey>.svg`.
   final String iconKey;
 
-  /// Passos em português para a tela de detalhe.
+  /// Passos para a tela de detalhe (do catálogo: normalmente em inglês).
   final List<String> instructions;
 
   /// ID da pasta no free-exercise-db (ex.: `Barbell_Bench_Press_-_Medium_Grip`).
@@ -51,23 +51,5 @@ class Exercise {
     final folder = freeExerciseDbFolder;
     if (folder == null || folder.isEmpty) return const [];
     return FreeExerciseDb.animationPairUris(folder);
-  }
-
-  factory Exercise.fromJson(Map<String, dynamic> json) {
-    return Exercise(
-      id: json['id'] as String,
-      name: json['name'] as String,
-      muscleGroup: json['muscleGroup'] as String,
-      musclesLabel: (json['musclesLabel'] as List<dynamic>)
-          .map((e) => e as String)
-          .toList(growable: false),
-      sets: (json['sets'] as num).toInt(),
-      reps: json['reps'].toString(),
-      iconKey: json['iconKey'] as String,
-      instructions: (json['instructions'] as List<dynamic>)
-          .map((e) => e as String)
-          .toList(growable: false),
-      freeExerciseDbFolder: json['freeExerciseDbFolder'] as String?,
-    );
   }
 }

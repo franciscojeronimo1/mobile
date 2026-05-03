@@ -29,6 +29,7 @@ class _GymHeaderState extends ConsumerState<GymHeader> {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    final query = ref.watch(filtersProvider).query;
 
     return Container(
       decoration: const BoxDecoration(
@@ -55,8 +56,13 @@ class _GymHeaderState extends ConsumerState<GymHeader> {
             const SizedBox(height: 16),
             _SearchField(
               controller: _controller,
+              showClear: query.isNotEmpty,
               onChanged: (value) =>
                   ref.read(filtersProvider.notifier).setQuery(value),
+              onClear: () {
+                _controller.clear();
+                ref.read(filtersProvider.notifier).setQuery('');
+              },
             ),
           ],
         ),
@@ -66,10 +72,17 @@ class _GymHeaderState extends ConsumerState<GymHeader> {
 }
 
 class _SearchField extends StatelessWidget {
-  const _SearchField({required this.controller, required this.onChanged});
+  const _SearchField({
+    required this.controller,
+    required this.onChanged,
+    required this.showClear,
+    required this.onClear,
+  });
 
   final TextEditingController controller;
   final ValueChanged<String> onChanged;
+  final bool showClear;
+  final VoidCallback onClear;
 
   @override
   Widget build(BuildContext context) {
@@ -94,18 +107,29 @@ class _SearchField extends StatelessWidget {
                 fontSize: 14,
                 fontWeight: FontWeight.w500,
               ),
-              decoration: const InputDecoration(
+              decoration: InputDecoration(
                 isCollapsed: true,
                 border: InputBorder.none,
                 hintText: 'Buscar exercício...',
-                hintStyle: TextStyle(
+                hintStyle: const TextStyle(
                   color: AppColors.headerSearchIcon,
                   fontSize: 14,
                 ),
+                suffixIcon: showClear
+                    ? IconButton(
+                        onPressed: onClear,
+                        icon: const Icon(
+                          Icons.close,
+                          color: AppColors.headerSearchIcon,
+                          size: 18,
+                        ),
+                        visualDensity: VisualDensity.compact,
+                      )
+                    : null,
               ),
             ),
           ),
-          const SizedBox(width: 12),
+          if (!showClear) const SizedBox(width: 12),
         ],
       ),
     );

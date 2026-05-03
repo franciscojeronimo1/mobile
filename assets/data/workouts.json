@@ -1,260 +1,199 @@
 {
+  "schemaVersion": 2,
   "workouts": [
     {
       "id": "treino_a",
       "name": "Treino A",
-      "exercises": [
+      "entries": [
         {
-          "id": "supino_reto",
-          "name": "Supino Reto",
-          "muscleGroup": "peito",
-          "musclesLabel": ["Peitoral maior", "Tríceps"],
+          "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
           "sets": 4,
-          "reps": "10",
-          "iconKey": "chest",
-          "freeExerciseDbFolder": "Barbell_Bench_Press_-_Medium_Grip",
-          "instructions": [
-            "Deite-se no banco plano. Segure a barra com pegada média (cotovelos cerca de 90° no meio do movimento) e retira a barra do suporte com os braços estendidos.",
-            "Inspire e desça a barra com controle até encostar levemente no meio do peitoral.",
-            "Expire e empurre a barra para cima contraindo o peitoral; trave os cotovelos no topo por um instante e repita.",
-            "Ao terminar, recoloque a barra com segurança no rack."
-          ]
+          "reps": "10"
         },
         {
-          "id": "supino_inclinado",
-          "name": "Supino Inclinado",
-          "muscleGroup": "peito",
-          "musclesLabel": ["Peitoral superior", "Ombro anterior"],
+          "exerciseId": "Barbell_Incline_Bench_Press_-_Medium_Grip",
           "sets": 3,
-          "reps": "12",
-          "iconKey": "chest",
-          "freeExerciseDbFolder": "Barbell_Incline_Bench_Press_-_Medium_Grip",
-          "instructions": [
-            "Ajuste o banco em inclinação moderada (cerca de 30–45°). Deite-se e segure a barra com pegada um pouco mais larga que os ombros.",
-            "Retire a barra do suporte com os braços estendidos alinhados ao peitoral superior.",
-            "Desça a barra em direção à parte alta do peito, mantendo cotovelos sob controle.",
-            "Empurre para cima até estender os braços e repita mantendo lombar estável no banco."
-          ]
+          "reps": "12"
         },
         {
-          "id": "crucifixo",
-          "name": "Crucifixo",
-          "muscleGroup": "peito",
-          "musclesLabel": ["Peitoral maior"],
+          "exerciseId": "Dumbbell_Flyes",
           "sets": 3,
-          "reps": "12",
-          "iconKey": "chest",
-          "freeExerciseDbFolder": "Dumbbell_Flyes",
-          "instructions": [
-            "Deite-se no banco plano com um halter em cada mão e braços estendidos acima do peito, palmas uma em frente à outra.",
-            "Com leve flexão de cotovelo, abra os braços em arco até sentir alongamento no peitoral.",
-            "Traga os halteres de volta ao centro contraindo o peitoral, sem bater os pesos.",
-            "Mantenha os pés firmes e o core ativo durante todo o movimento."
-          ]
+          "reps": "12"
         },
         {
-          "id": "triceps_pulley",
-          "name": "Tríceps Pulley",
-          "muscleGroup": "triceps",
-          "musclesLabel": ["Tríceps braquial"],
+          "exerciseId": "Cable_Crossover",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "exerciseId": "Incline_Dumbbell_Press",
+          "sets": 3,
+          "reps": "10"
+        },
+        {
+          "exerciseId": "Dumbbell_Shoulder_Press",
+          "sets": 3,
+          "reps": "10"
+        },
+        {
+          "exerciseId": "Side_Lateral_Raise",
+          "sets": 3,
+          "reps": "15"
+        },
+        {
+          "exerciseId": "Cable_Rope_Overhead_Triceps_Extension",
           "sets": 4,
-          "reps": "12",
-          "iconKey": "triceps",
-          "freeExerciseDbFolder": "Cable_Rope_Overhead_Triceps_Extension",
-          "instructions": [
-            "Prenda uma corda na polia baixa. Segure as pontas com pegada neutra (palmas uma em frente à outra) e levante os braços até ficarem quase perpendiculares ao chão, cotovelos próximos à cabeça.",
-            "Mantenha os braços superiores estáveis e flexione os cotovelos levando as mãos atrás da cabeça até sentir alongamento no tríceps.",
-            "Estenda os cotovelos voltando à linha inicial, contraindo bem o tríceps sem projetar os cotovelos para os lados.",
-            "Controle a descida e repita mantendo abdômen firme e costas neutras."
-          ]
+          "reps": "12"
         },
         {
-          "id": "triceps_frances",
-          "name": "Tríceps Francês",
-          "muscleGroup": "triceps",
-          "musclesLabel": ["Tríceps braquial"],
+          "exerciseId": "Lying_Triceps_Press",
           "sets": 3,
-          "reps": "12",
-          "iconKey": "triceps",
-          "freeExerciseDbFolder": "Lying_Triceps_Press",
-          "instructions": [
-            "Deite-se no banco plano com a barra ou halteres acima do peito, braços estendidos.",
-            "Flexione apenas os cotovelos levando o peso em direção à testa ou linha da testa, mantendo os cotovelos apontados para frente.",
-            "Estenda os braços contraindo o tríceps sem travar as articulações com violência.",
-            "Evite abrir os cotovelos para os lados para não sobrecarregar o ombro."
-          ]
+          "reps": "12"
+        },
+        {
+          "exerciseId": "Bench_Dips",
+          "sets": 3,
+          "reps": "12"
         }
       ]
     },
     {
       "id": "treino_b",
       "name": "Treino B",
-      "exercises": [
+      "entries": [
         {
-          "id": "puxada_frontal",
-          "name": "Puxada Frontal",
-          "muscleGroup": "costas",
-          "musclesLabel": ["Dorsal", "Bíceps"],
+          "exerciseId": "Close-Grip_Front_Lat_Pulldown",
           "sets": 4,
-          "reps": "12",
-          "iconKey": "back",
-          "freeExerciseDbFolder": "Close-Grip_Front_Lat_Pulldown",
-          "instructions": [
-            "Sente-se na máquina com as coxas fixadas e segure a barra com pegada fechada ou moderada e palmas voltadas para você.",
-            "Inicie com os braços estendidos e peito erguido, escápulas estáveis.",
-            "Puxe a barra em direção à parte superior do peito, levando os cotovelos para baixo e para trás.",
-            "Controle a volta mantendo tensão no dorsal e repita sem balançar o tronco."
-          ]
+          "reps": "12"
         },
         {
-          "id": "remada_curvada",
-          "name": "Remada Curvada",
-          "muscleGroup": "costas",
-          "musclesLabel": ["Dorsal", "Trapézio médio"],
+          "exerciseId": "Wide-Grip_Lat_Pulldown",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "exerciseId": "Bent_Over_Barbell_Row",
           "sets": 4,
-          "reps": "10",
-          "iconKey": "back",
-          "freeExerciseDbFolder": "Bent_Over_Barbell_Row",
-          "instructions": [
-            "Com os pés na largura dos quadris, incline o tronco à frente mantendo a coluna neutra e joelhos levemente fletidos.",
-            "Segure a barra com pegada na largura dos ombros e deixe ela pendurada com os braços estendidos.",
-            "Puxe a barra em direção ao umbigo ou baixo do abdômen, aproximando as escápulas.",
-            "Desça a barra com controle e mantenha o core firme para não arredondar as costas."
-          ]
+          "reps": "10"
         },
         {
-          "id": "remada_baixa",
-          "name": "Remada Baixa",
-          "muscleGroup": "costas",
-          "musclesLabel": ["Dorsal", "Romboides"],
+          "exerciseId": "One-Arm_Dumbbell_Row",
           "sets": 3,
-          "reps": "12",
-          "iconKey": "back",
-          "freeExerciseDbFolder": "Leverage_Iso_Row",
-          "instructions": [
-            "Ajuste o encosto e o peso. Segure as manoplas com peito erguido e pés apoiados.",
-            "Puxe as alças em direção ao tronco retraindo as escápulas e flexionando os cotovelos.",
-            "Faça uma pausa curta com as omoplatas contraídas.",
-            "Retorne com controle até os braços quase estenderem, mantendo tensão na musculatura das costas."
-          ]
+          "reps": "10"
         },
         {
-          "id": "rosca_direta",
-          "name": "Rosca Direta",
-          "muscleGroup": "biceps",
-          "musclesLabel": ["Bíceps braquial"],
+          "exerciseId": "Leverage_Iso_Row",
           "sets": 3,
-          "reps": "12",
-          "iconKey": "biceps",
-          "freeExerciseDbFolder": "Barbell_Curl",
-          "instructions": [
-            "Em pé, segure a barra com pegada na largura dos ombros e palmas voltadas para frente.",
-            "Mantenha cotovelos fixos ao lado do corpo e o core estável.",
-            "Flexione os cotovelos levando a barra em direção aos ombros sem inclinar o tronco para trás.",
-            "Desça lentamente até os braços quase estenderem e repita."
-          ]
+          "reps": "12"
         },
         {
-          "id": "rosca_alternada",
-          "name": "Rosca Alternada",
-          "muscleGroup": "biceps",
-          "musclesLabel": ["Bíceps braquial", "Braquial"],
+          "exerciseId": "Straight-Arm_Pulldown",
           "sets": 3,
-          "reps": "12",
-          "iconKey": "biceps",
-          "freeExerciseDbFolder": "Dumbbell_Alternate_Bicep_Curl",
-          "instructions": [
-            "Em pé, segure um halter em cada mão com os braços ao lado do corpo e palmas voltadas para o corpo ou para frente.",
-            "Flexione um cotovelo por vez, supinando levemente o punho no topo do movimento.",
-            "Controle a descida e alterne o outro braço.",
-            "Evite usar impulso com as costas ou o quadril."
-          ]
+          "reps": "15"
+        },
+        {
+          "exerciseId": "Chin-Up",
+          "sets": 3,
+          "reps": "8"
+        },
+        {
+          "exerciseId": "Face_Pull",
+          "sets": 3,
+          "reps": "15"
+        },
+        {
+          "exerciseId": "Barbell_Shrug",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "exerciseId": "Barbell_Curl",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "exerciseId": "Dumbbell_Alternate_Bicep_Curl",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "exerciseId": "Preacher_Curl",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "exerciseId": "Hammer_Curls",
+          "sets": 3,
+          "reps": "12"
         }
       ]
     },
     {
       "id": "treino_c",
       "name": "Treino C",
-      "exercises": [
+      "entries": [
         {
-          "id": "agachamento",
-          "name": "Agachamento",
-          "muscleGroup": "pernas",
-          "musclesLabel": ["Quadríceps", "Glúteos"],
+          "exerciseId": "Barbell_Full_Squat",
           "sets": 5,
-          "reps": "8",
-          "iconKey": "legs",
-          "freeExerciseDbFolder": "Barbell_Full_Squat",
-          "instructions": [
-            "Posicione a barra nas costas (alta ou baixa) com os pés na largura dos ombros ou um pouco mais abertos.",
-            "Desça flexionando quadris e joelhos até as coxas ficarem paralelas ao chão ou na amplitude que conseguir com boa forma.",
-            "Mantenha joelhos alinhados com os pés e coluna neutra.",
-            "Suba empurrando o chão com os pés e estendendo quadris e joelhos até a posição inicial."
-          ]
+          "reps": "8"
         },
         {
-          "id": "leg_press",
-          "name": "Leg Press",
-          "muscleGroup": "pernas",
-          "musclesLabel": ["Quadríceps", "Glúteos"],
-          "sets": 4,
-          "reps": "12",
-          "iconKey": "legs",
-          "freeExerciseDbFolder": "Leg_Press",
-          "instructions": [
-            "Sente-se na máquina com os pés no meio da plataforma, na largura dos ombros.",
-            "Destrave a segurança e desça controlando até joelhos formarem cerca de 90° sem levantar a lombar do encosto.",
-            "Empurre a plataforma até quase estender os joelhos, sem travá-los de forma brusca.",
-            "Repita com amplitude confortável e sem arredondar a coluna."
-          ]
-        },
-        {
-          "id": "cadeira_extensora",
-          "name": "Cadeira Extensora",
-          "muscleGroup": "pernas",
-          "musclesLabel": ["Quadríceps"],
+          "exerciseId": "Goblet_Squat",
           "sets": 3,
-          "reps": "15",
-          "iconKey": "legs",
-          "freeExerciseDbFolder": "Leg_Extensions",
-          "instructions": [
-            "Ajuste o encosto e o rolete para que os joelhos fiquem alinhados ao eixo da articulação da máquina.",
-            "Segure as alças, mantenha lombar apoiada e estenda os joelhos até alinhar as pernas.",
-            "Faça uma contração curta no quadríceps no topo.",
-            "Desça com controle até cerca de 90° de flexão de joelho e repita."
-          ]
+          "reps": "12"
         },
         {
-          "id": "stiff",
-          "name": "Stiff",
-          "muscleGroup": "pernas",
-          "musclesLabel": ["Posteriores", "Glúteos"],
+          "exerciseId": "Leg_Press",
           "sets": 4,
-          "reps": "10",
-          "iconKey": "legs",
-          "freeExerciseDbFolder": "Barbell_Deadlift",
-          "instructions": [
-            "Com os pés na largura do quadril, segure a barra com pegada mista ou pronada e costas neutras.",
-            "Flexione levemente os joelhos e leve o quadril para trás, descendo a barra rente às pernas.",
-            "Sinta o alongamento nos posteriores sem arredondar a coluna.",
-            "Suba estendendo quadris e joelhos até ficar em pé, contraindo glúteos no final."
-          ]
+          "reps": "12"
         },
         {
-          "id": "prancha",
-          "name": "Prancha",
+          "exerciseId": "Leg_Extensions",
+          "sets": 3,
+          "reps": "15"
+        },
+        {
+          "exerciseId": "Lying_Leg_Curls",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "exerciseId": "Barbell_Deadlift",
+          "sets": 4,
+          "reps": "10"
+        },
+        {
+          "exerciseId": "Romanian_Deadlift",
+          "sets": 3,
+          "reps": "10"
+        },
+        {
+          "exerciseId": "Good_Morning",
+          "sets": 3,
+          "reps": "10"
+        },
+        {
+          "exerciseId": "Seated_Calf_Raise",
+          "sets": 4,
+          "reps": "15"
+        },
+        {
+          "exerciseId": "Russian_Twist",
+          "sets": 3,
+          "reps": "20"
+        },
+        {
+          "exerciseId": "Hanging_Leg_Raise",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "exerciseId": "Incline_Push-Up",
+          "displayName": "Prancha",
           "muscleGroup": "abdomen",
-          "musclesLabel": ["Core"],
+          "musclesLabel": ["Core", "Abdômen"],
           "sets": 3,
-          "reps": "45s",
-          "iconKey": "plank",
-          "freeExerciseDbFolder": "Incline_Push-Up",
-          "instructions": [
-            "Apoie os antebraços no chão com os cotovelos alinhados aos ombros e os punhos paralelos.",
-            "Estenda as pernas e eleve o corpo formando uma linha reta do calcanhar à cabeça.",
-            "Contraia abdômen e glúteos e mantenha a respiração constante sem deixar o quadril cair ou subir.",
-            "Segure o tempo prescrito ou faça séries progressivas respeitando a forma."
-          ]
+          "reps": "45s"
         }
       ]
     }

@@ -13,7 +13,7 @@ final _router = GoRouter(
     GoRoute(
       path: '/exercise/:exerciseId',
       builder: (context, state) {
-        final id = state.pathParameters['exerciseId']!;
+        final id = Uri.decodeComponent(state.pathParameters['exerciseId']!);
         final extra = state.extra as ExerciseDetailExtra?;
         return ExerciseDetailPage(exerciseId: id, extra: extra);
       },
